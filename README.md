@@ -45,7 +45,7 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 ### Loss Curve
 
 <!-- TODO: Add your loss_curve.png screenshot from the notebook here -->
-![Training and Validation Loss](assets/loss_curve.png)
+![Training and Validation Loss](/kaggle/working/caption_examples.png)
 
 ### Caption Examples
 
