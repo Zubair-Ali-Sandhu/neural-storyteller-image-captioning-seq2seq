@@ -1,0 +1,10 @@
+torch
+torchvision
+gradio
+pillow
+nltk
+scikit-learn
+matplotlib
+pandas
+numpy
+tqdm
