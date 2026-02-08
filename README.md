@@ -15,7 +15,7 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 
 ---
 
-## 📌 Overview
+##  Overview
 
 | Component | Details |
 |-----------|---------|
@@ -29,7 +29,7 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 
 ---
 
-## 📊 Results
+##  Results
 
 ### Quantitative Evaluation (Test Set)
 
@@ -45,13 +45,13 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 ### Loss Curve
 
 <!-- TODO: Add your loss_curve.png screenshot from the notebook here -->
-![Training and Validation Loss](/kaggle/working/caption_examples.png)
+<img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/8037ad1d-7769-4cba-a8fe-61e70069d05e" />
 
 ### Caption Examples
 
 <!-- TODO: Add your caption_examples.png screenshot from the notebook here -->
-![Caption Examples — Ground Truth vs Greedy vs Beam Search](<img width="2489" height="467" alt="image" src="https://github.com/user-attachments/assets/261b0460-0879-41b6-9403-6eb3364e8d7c" />
-)
+<img width="2489" height="467" alt="image" src="https://github.com/user-attachments/assets/cf0b1311-c200-4e33-8cb5-1a0263984fa9" />
+
 
 **Sample output:**
 
@@ -61,7 +61,7 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Image
@@ -87,7 +87,7 @@ Encoder: Linear(2048→512) → BatchNorm → ReLU
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 .
@@ -107,7 +107,7 @@ Encoder: Linear(2048→512) → BatchNorm → ReLU
 
 ---
 
-## ⚙️ Setup & Usage
+##  Setup & Usage
 
 ### Prerequisites
 
@@ -133,7 +133,7 @@ The Gradio app will launch at `http://localhost:7860`.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **PyTorch** — model architecture and training
 - **torchvision** — ResNet-50 feature extraction
@@ -144,7 +144,7 @@ The Gradio app will launch at `http://localhost:7860`.
 
 ---
 
-## 📝 Notebook Walkthrough
+##  Notebook Walkthrough
 
 | Section | Description |
 |---------|-------------|
@@ -158,6 +158,6 @@ The Gradio app will launch at `http://localhost:7860`.
 
 ---
 
-## 📄 License
+##  License
 
 This project is for educational purposes as part of a Generative AI course assignment.
