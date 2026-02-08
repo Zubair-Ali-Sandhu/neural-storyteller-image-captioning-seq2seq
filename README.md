@@ -50,7 +50,8 @@ Upload any image, choose between Greedy or Beam Search decoding, and get an AI-g
 ### Caption Examples
 
 <!-- TODO: Add your caption_examples.png screenshot from the notebook here -->
-![Caption Examples — Ground Truth vs Greedy vs Beam Search](assets/caption_examples.png)
+![Caption Examples — Ground Truth vs Greedy vs Beam Search](<img width="2489" height="467" alt="image" src="https://github.com/user-attachments/assets/261b0460-0879-41b6-9403-6eb3364e8d7c" />
+)
 
 **Sample output:**
 
